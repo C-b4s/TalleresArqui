@@ -3,11 +3,11 @@
 #+options: d:(not "LOGBOOK") date:t e:t email:nil expand-links:t f:t
 #+options: inline:t num:t p:nil pri:nil prop:nil stat:t tags:t
 #+options: tasks:t tex:t timestamp:t title:t toc:nil todo:t |:t
-#+title: Taller de Configuracion de Entorno WSL
-#+date: 2026-04-08
-#+author: COLOQUE SU NOMBRE, COLOQUE SEGUNDO NOMBRE
-#+email: lenin.falconi@epn.edu.ec
-#+language: Espanol
+#+title: Taller de Configuración de Entorno WSL
+#+date: 2026-04-12
+#+author: Sebastián Josué
+#+email: sebastian.zuniga@epn.edu.ec
+#+language: Español
 #+select_tags: export
 #+exclude_tags: noexport
 #+creator: Emacs 27.1 (Org mode 9.7.5)
@@ -31,7 +31,6 @@
 #+latex_header: \setlength\headheight{43.0pt}
 #+LATEX_HEADER: \usepackage{tabularx}
 #+LATEX_HEADER: \usepackage{longtable}
-
 #+begin_export latex
 \fancyhead[C]{\includegraphics[scale=0.05]{../images/logoEPN.jpg}\\
 ESCUELA POLITECNICA NACIONAL\\FACULTAD DE INGENIERIA DE SISTEMAS\\
@@ -42,8 +41,8 @@ ARQUITECTURA DE COMPUTADORES}
 * Objetivos
 
 - Configurar y validar el entorno de trabajo para la asignatura de Arquitectura de Computadores en Linux o WSL.
-- Verificar la instalacion de herramientas base: mamba/anaconda (Python), Emacs y \LaTeX.
-- Documentar evidencias tecnicas mediante capturas y comandos ejecutados.
+- Verificar la instalación de herramientas base: mamba/anaconda (Python), Emacs y \LaTeX.
+- Documentar evidencias técnicas mediante capturas y comandos ejecutados.
 
 * Instrucciones
 
@@ -57,7 +56,7 @@ ARQUITECTURA DE COMPUTADORES}
 6. Verifique que en las distintas secciones de este archivo esté
    identificado con nombre e email el aporte del estudiante.
 
-Si require insertar una imagen, crear una carpeta ~images~ y colocar
+Si requiere insertar una imagen, crear una carpeta ~images~ y colocar
 la imagen dentro. Para llamar la imagen desde Emacs use ~C-c C-l~ y
 busque el archivo o escriba:Puede insertar una imagen con la sintaxis:
 
@@ -67,7 +66,7 @@ busque el archivo o escriba:Puede insertar una imagen con la sintaxis:
 * Actividades
 ** Configuración de WSL con Ubuntu, \LaTeX, Python e Emacs
 
-1. Verificacion de entorno mamba/anaconda
+1. Verificación de entorno mamba/anaconda
    1. Active WSL (si aplica) y su entorno de trabajo.
    2. Ejecute ~mamba info~ con ~C-c C-c~ dentro del bloque de código.
    3. Si el comando falla, active un entorno con ~mamba activate iccd332~ e intente de nuevo.
@@ -77,9 +76,32 @@ busque el archivo o escriba:Puede insertar una imagen con la sintaxis:
    #+end_src
   
    #+RESULTS:
+   #+begin_example
+
+	  libmamba version : 2.5.0
+	     mamba version : 2.5.0
+	      curl version : libcurl/8.19.0 OpenSSL/3.6.1 zlib/1.3.2 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.68.1 mit-krb5/1.22.2
+	libarchive version : libarchive 3.8.6 zlib/1.3.2 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.5 libb2/bundled
+	  envs directories : /home/sebaszun-epn/.local/share/mamba/envs
+	     package cache : /home/sebaszun-epn/.local/share/mamba/pkgs
+			     /home/sebaszun-epn/.mamba/pkgs
+	       environment : iccd332 (active)
+	      env location : /home/sebaszun-epn/.local/share/mamba/envs/iccd332
+	 user config files : /home/sebaszun-epn/.mambarc
+    populated config files : 
+	  virtual packages : __unix=0=0
+			     __linux=6.6.87=0
+			     __glibc=2.39=0
+			     __archspec=1=x86_64_v3
+			     __cuda=12.2=0
+		  channels : https://conda.anaconda.org/conda-forge/linux-64
+			     https://conda.anaconda.org/conda-forge/noarch
+	  base environment : /home/sebaszun-epn/.local/share/mamba
+		  platform : linux-64
+   #+end_example
 
 
-2. Verificacion de Python
+2. Verificación de Python
    1. Active el entorno ~iccd332~ para abrir Emacs con ~mamba activate iccd332~.
    2. Ejecute ~python --version~ en la consola y desde Emacs.
 
@@ -88,9 +110,9 @@ busque el archivo o escriba:Puede insertar una imagen con la sintaxis:
    #+end_src
 
    #+RESULTS:
-   : Python 3.9.23
+   : Python 3.11.15
 
-3. Verificacion de Emacs
+3. Verificación de Emacs
    Ejecute ~emacs --version~ en la consola y desde Emacs.
 
    #+begin_src shell :exports both :results verbatim
@@ -98,9 +120,15 @@ busque el archivo o escriba:Puede insertar una imagen con la sintaxis:
    #+end_src
 
    #+RESULTS:
+   : GNU Emacs 29.3
+   : Copyright (C) 2024 Free Software Foundation, Inc.
+   : GNU Emacs comes with ABSOLUTELY NO WARRANTY.
+   : You may redistribute copies of GNU Emacs
+   : under the terms of the GNU General Public License.
+   : For more information about these matters, see the file named COPYING.
 
 
-4. Verificacion de LaTeX
+4. Verificación de LaTeX
    Ejecute ~latex --version~ en la consola y desde Emacs.
 
    #+begin_src shell :exports both :results verbatim
@@ -108,14 +136,28 @@ busque el archivo o escriba:Puede insertar una imagen con la sintaxis:
    #+end_src
 
    #+RESULTS:
+   #+begin_example
+   pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)
+   kpathsea version 6.3.5
+   Copyright 2023 Han The Thanh (pdfTeX) et al.
+   There is NO warranty.  Redistribution of this software is
+   covered by the terms of both the pdfTeX copyright and
+   the Lesser GNU General Public License.
+   For more information about these matters, see the file
+   named COPYING and the pdfTeX source.
+   Primary author of pdfTeX: Han The Thanh (pdfTeX) et al.
+   Compiled with libpng 1.6.43; using libpng 1.6.43
+   Compiled with zlib 1.3; using zlib 1.3
+   Compiled with xpdf version 4.04
+   #+end_example
 
 
-5. Registro de problemas y solucion aplicada
+5. Registro de problemas y solución aplicada
 
-Complete la siguiente tabla si tuvo errores durante la configuracion:
+Complete la siguiente tabla si tuvo errores durante la configuración:
 
 #+ATTR_LATEX: :environment tabularx :width \textwidth :align lXX
-| *Herramienta* | *Problema observado* | *Solucion aplicada* |
+| *Herramienta* | *Problema observado* | *Solución aplicada* |
 |---------------+----------------------+---------------------|
 |               |                      |                     |
 |               |                      |                     |
@@ -137,13 +179,16 @@ tabla. Dentro de la región de la tabla puede dar C-c C-c para alinear
 automáticamente la tabla al contenido del texto que escriba. Para
 generar una nueva fila escriba presione la tecla TAB
 
-<Estudiante A>
+Sebastián Josué Zúñiga Mendoza
 #+ATTR_LATEX: :environment longtable :align |p{0.2\linewidth}|p{0.3\linewidth}|p{0.2\linewidth}|p{0.3\linewidth}|
-| *Comando*         | *Descripción*               | *Comando* | *Descripción*                     |
-|-------------------+-----------------------------+-----------+-----------------------------------|
-| ~C-c C-e # latex~ | Insertar template de  latex | ~C-x C-s~ | Guardar los cambios en el archivo |
-|                   |                             |           |                                   |
-|                   |                             |           |                                   |
+| *Comando* | *Descripción*                                                                                           | *Comando* | *Descripción*                                                     |
+|-----------+---------------------------------------------------------------------------------------------------------+-----------+-------------------------------------------------------------------|
+| ~C-l~     | Cambiar la posición del texto ubicado alrededor del cursor, al centro, final y principio de la pantalla | ~C-f~     | Moverse un caracter hacia adelante                                |
+| ~M-f~     | Moverse una palabra hacia adelante                                                                      | ~M-b~     | Moverse una palabra hacia atrás                                   |
+| ~C-x 1~   | Expandir una ventana y borrar las demás                                                                 | ~M-k~     | Eliminar hasta el final de la oración actual                      |
+| ~C-w~     | Eliminar toda una región seleccionada con C-<SPC>                                                       | ~C-x C-b~ | Mostrar la lista de buffers                                       |
+| ~C-x 2~   | Dividir la pantalla en dos ventanas                                                                     | ~C-M-v~   | En ventanas divididas, desplazar la ventana  inferior hacia abajo |
+|           |                                                                                                         |           |                                                                   |
 
 <Estudiante B>
 #+ATTR_LATEX: :environment longtable :align |p{0.2\linewidth}|p{0.3\linewidth}|p{0.2\linewidth}|p{0.3\linewidth}|
@@ -214,7 +259,7 @@ Estudiante C:
 #+begin_src org
 [[./estudianteC-game.png]]
 #+end_src
-
+n
 Estudiante D: 
 |-----------+---------|
 | iteración | Puntaje |
@@ -239,8 +284,8 @@ Para consultar lo que hace un comando ejecute:
    ayuda. Presione las teclas del comando. Por ejemplo, ~C-x C-f~
 3. Emacs abrirá un nuevo buffer con la descripción del comando.
 4. Cambie al buffer de la ayuda con ~C-x o~
-5. Seleccione el primer parrafo de ayuda ubicando el cursor al inicio
-   del parrafo y activando la marcación de texto con
+5. Seleccione el primer párrafo de ayuda ubicando el cursor al inicio
+   del párrafo y activando la marcación de texto con
    ~C-SPC~. Seleccione avanzando por palabras ~M-f~ o directamente
    toda la linea ~C-e~
 6. Una vez seleccionado, copie el texto con ~M-w~.
@@ -248,13 +293,16 @@ Para consultar lo que hace un comando ejecute:
 8. Pegue el texto en <Pegar lo que dice el...> con ~C-y~
 
 **Comandos Fáciles**
-1. **Estudiante A:** <Poner el comando>. <Pegar lo que dice el primer párrafo de la ayuda>
+1. **Sebastián Zúñiga:**
+    ~C-x s~  C-x s runs the command save-some-buffers (found in global-map), which
+is an interactive native-compiled Lisp function in ‘files.el’
 2. **Estudiante B:** <Poner el comando>. <Pegar lo que dice el primer párrafo de la ayuda>
 3. 
 4. 
 
 **Comandos Difíciles**
-1. **Estudiante A:** <Poner el comando>. <Pegar lo que dice el primer párrafo de la ayuda>
+1. **Sebastián Zúñiga** ~C-M-v~.C-M-v runs the command scroll-other-window (found in global-map),
+which is an interactive native-compiled Lisp function in ‘window.el’ 
 2. **Estudiante B:** <Poner el comando>. <Pegar lo que dice el primer párrafo de la ayuda>
 3.
 
@@ -270,6 +318,7 @@ de grupo. Por defecto será la primera persona designada en la lista compartida.
 |                 |                         |             |
 |-----------------+-------------------------+-------------|
 
+<<<<<<< HEAD
 * Verificación de Entregables [0%]:
 Ejecute ~C-c C-c~ sobre los ítems de tarea según se hayan cumplido o
 no. Si un ítem no pudo realizarse apunte en la siguiente sección las

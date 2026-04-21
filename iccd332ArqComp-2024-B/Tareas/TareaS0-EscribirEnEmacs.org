@@ -5,8 +5,8 @@
 #+options: tasks:t tex:t timestamp:t title:t toc:nil todo:t |:t
 #+title: Lógica Digital
 #+date: 2026-XX-XX Si escribes dd y le das ~C-TAB~ Emacs escribe la fecha por ti
-#+author: COLOQUE SU NOMBRE
-#+email: lenin.falconi@epn.edu.ec
+#+author: Zúñiga Sebastián
+#+email: sebastian.zuniga@epn.edu.ec
 #+language: Español
 #+select_tags: export
 #+exclude_tags: noexport
@@ -86,10 +86,26 @@ Escriba sus argumentos lo mejor que pueda, guarde el documento .ORG y
 Suba el documento .ORG
 * Análisis Crítico
 ** De Chat-GPT, sus sesgos, nuestros sesgos y el Pensamiento Crítico:
+Las respuestas proporcionadas por Chat-GPT deben ser contrastadas
+constantemente con otras fuentes de inforamción confiables. Muchas
+veces, usamos esta herramienta como una fuente primaria, considerando
+que todo lo que se nos diga es verosímil y absoluto. Sin embargo, los
+modelos de IA poseen sesgos que, si bien pueden ser manejados mediante
+el uso de un prompt elaborado, pueden ser determinantes para que las
+respuestas tengan cierta inclinación hacia alguna postura o
+corriente.
 
-Escriba aquí su respuesta.
 ** G. Hinton sobre la IA y los Sistemas Económicos ¿Es la IA democratizable?
-Escriba aquí su respuesta.
+En realidad, considero que la forma en que los líderes políticos y
+auoridades administrativas emplean la IA tiene consecuencias directas
+en la población, ya sea positivas o negativas. Aunque se intente
+democratizar la IA, siempre habrá segmentos de la población que no
+podrán adapotarse a la velocidad de los avances tecnológicos por
+situaciones como la pobreza, la brecha digital y la formación
+académica precaria en ciertos sectores. Los gobiernos que distribuyan
+los recursos de mejor manera podrán garantizar un bienestar social
+adecuado en la población, pero el uso que se le dé a la IA seguirá
+dependiendo de la formación del individuo y su situación socioeconómica.
 
 
 
